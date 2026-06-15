@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Courier New', Courier, monospace; /* Monospace keeps digit widths stable */
+}
+
+body {
+    background: #090d16;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.timer-container {
+    background: #111827;
+    border: 2px solid #1f2937;
+    padding: 40px;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 440px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.7);
+}
+
+h2 {
+    color: #f3f4f6;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+    font-family: sans-serif;
+}
+
+.subtitle {
+    color: #6b7280;
+    font-size: 0.85rem;
+    margin-bottom: 35px;
+    font-family: sans-serif;
+}
+
+.time-display {
+    background: #030712;
+    padding: 25px 10px;
+    border-radius: 12px;
+    font-size: 3.8rem;
+    font-weight: 700;
+    color: #10b981; /* Classic digital green */
+    text-shadow: 0 0 15px rgba(16, 185, 129, 0.4);
+    margin-bottom: 35px;
+    border: 1px solid #111827;
+}
+
+.control-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.btn {
+    flex: 1;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: sans-serif;
+    transition: all 0.2s ease;
+}
+
+.start { background: #10b981; color: #030712; }
+.start:hover { background: #059669; }
+
+.pause { background: #f59e0b; color: #030712; }
+.pause:hover { background: #d97706; }
+
+.reset { background: #ef4444; color: #ffffff; }
+.reset:hover { background: #dc2626; }
+
+/* Disabled button state visual treatment */
+.btn:disabled {
+    background: #1f2937;
+    color: #4b5563;
+    cursor: not-allowed;
+    text-shadow: none;
+}
